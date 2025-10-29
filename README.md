@@ -1,2 +1,3 @@
-#static web page
+#staticwebpage
+
 this is my first webpage deployed in github pages
